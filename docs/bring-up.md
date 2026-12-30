@@ -18,6 +18,19 @@ Supply (−) ──────────────────────�
 - 10 Ω resistor: it limits the first charge current. If VMOT stays much lower than the supply voltage or if the resistor becomes hot, switch the supply off immediately. Remove the resistor before you operate a motor.
 - Cables: ≥ 1.5 mm², short, positive and negative twisted together.
 
+## First power-up: bus charge
+
+Bus capacitance C = 6 × 680 µF (C46, C47, C71–C74) + 11 × 4.7 µF (C26, C27, C37, C39–C41, C43, C44, C75–C77) = **4131.7 µF ≈ 4.13 mF** (nominal values).
+
+| Supply | Stored energy ½ C V² | With 10 Ω: peak current | With 10 Ω: charge time (5 τ, 99 %) | Without 10 Ω: charge time at the 5 A supply limit |
+|---|---|---|---|---|
+| 12 V | 0.30 J | 1.2 A | ≈ 0.21 s | ≈ 10 ms |
+| 24 V | 1.19 J | 2.4 A | ≈ 0.21 s | ≈ 20 ms |
+
+- **With the 10 Ω resistor** (first power-up): τ = R C ≈ 41 ms. The peak current is below 5 A, so the supply limit does not operate. The resistor takes the same energy as the capacitors (0.30 J / 1.19 J); this is not a problem for a 10 W part.
+- **Without the resistor**: the supply charges the bus with a constant 5 A (t = C V / 5 A). The bus voltage increases by ≈ 1.2 V/ms. This is much slower than the DRV8301 limit of 1 V/µs.
+- ASSUMPTIONS: the diode voltage drop and the board current are ignored; the ceramic capacitors have their nominal value (their real value is lower at DC voltage, effect ≤ 1.3 %); the electrolytic capacitor tolerance is not included; the supply limits the current immediately. The output capacitors of a real supply can give a short current peak above 5 A when there is no resistor.
+
 ## Power sequence
 
 | Configuration | On | Off |
