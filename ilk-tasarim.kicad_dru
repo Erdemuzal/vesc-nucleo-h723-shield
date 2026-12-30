@@ -1,0 +1,15 @@
+(version 1)
+# Custom design rules (2026-11-24). Board-wide minimum track width is 0.15 mm (floor for the U3 fan-out only);
+# everywhere else the rules below keep 0.2 mm. JLCPCB standard 4-layer capability: 0.09 mm track / space.
+
+(rule "track width 0.2 outside the U3 fan-out"
+  (condition "A.Type == 'Track' && !A.enclosedByArea('SIG_U3_FANOUT')")
+  (constraint track_width (min 0.2mm)))
+
+(rule "track width 0.2 for non-logic nets in the U3 fan-out"
+  (condition "A.Type == 'Track' && A.enclosedByArea('SIG_U3_FANOUT') && !(A.NetName == '/DRV_SPI_SCK' || A.NetName == '/DRV_SPI_MOSI' || A.NetName == '/DRV_SPI_MISO' || A.NetName == '/DRV_SPI_NCS' || A.NetName == '/DRV_PWRGD' || A.NetName == '/DRV_NOCTW' || A.NetName == '/DRV_NFAULT' || A.NetName == 'Net-(U3-DTC)' || A.NetName == '/DRV_EN_GATE' || A.NetName == '/PWM_AH' || A.NetName == '/PWM_AL' || A.NetName == '/PWM_BH' || A.NetName == '/PWM_BL' || A.NetName == '/PWM_CH' || A.NetName == '/PWM_CL')")
+  (constraint track_width (min 0.2mm)))
+
+(rule "clearance 0.15 in the U3 fan-out (U3 pin pitch 0.5 mm)"
+  (condition "A.intersectsArea('SIG_U3_FANOUT') && B.intersectsArea('SIG_U3_FANOUT')")
+  (constraint clearance (min 0.15mm)))

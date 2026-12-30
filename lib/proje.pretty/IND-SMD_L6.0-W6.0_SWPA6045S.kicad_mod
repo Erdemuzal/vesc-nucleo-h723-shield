@@ -1,0 +1,210 @@
+(footprint "IND-SMD_L6.0-W6.0_SWPA6045S"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "22uH ±20%")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "7c03a87d-d2f9-4221-95eb-f54e6a75a9b8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "IND-SMD_L6.0-W6.0_SWPA6045S"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "7d5bb1af-fcca-4160-aff9-0b260c6164ec")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ef7bcee3-40ad-44e7-ba64-594d093776a7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Sunlord SWPA6045S (C83454). Pads per Sunlord recommended land pattern: a=2.8 b=1.7 c=5.7 mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3f24ee08-8a8b-4ba1-8b82-89c08fa775a4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC" "C83454"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "78efed2f-ab68-4545-b28d-0314981cdc85")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.08 -3.08)
+		(end 3.08 -3.08)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8e4d04e5-e6a8-414e-bf46-0e61b8c3e646")
+	)
+	(fp_line
+		(start -3.08 -2.66)
+		(end -3.08 -3.08)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0c302e1f-9700-4d27-a91d-3e9691956fc3")
+	)
+	(fp_line
+		(start -3.08 2.66)
+		(end -3.08 3.08)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c601c97a-1eb6-498c-b9f7-d1e0b29c6724")
+	)
+	(fp_line
+		(start -3.08 3.08)
+		(end 3.08 3.08)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ef40e472-12da-4ef7-abec-29c680db13c9")
+	)
+	(fp_line
+		(start 3.08 -3.08)
+		(end 3.08 -2.66)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "07563a1d-8c91-4de6-aa21-ee573171ed3f")
+	)
+	(fp_line
+		(start 3.08 3.08)
+		(end 3.08 2.66)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d66e20b8-a96a-4cd2-9246-9904d6e4ddb9")
+	)
+	(fp_circle
+		(center -2.97 2.97)
+		(end -2.94 2.97)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "b9683d8f-d022-4695-895a-3611fda22ad8")
+	)
+	(fp_line
+		(start -3.35 -3.35)
+		(end 3.35 -3.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "421ffc04-2a17-43e0-93d4-f60cb377a3ce")
+	)
+	(fp_line
+		(start -3.35 3.35)
+		(end -3.35 -3.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "04639f77-52b9-4d47-81cd-2de3be6d4ca9")
+	)
+	(fp_line
+		(start 3.35 -3.35)
+		(end 3.35 3.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e33c58e2-4faa-4e21-876f-62d08e111da6")
+	)
+	(fp_line
+		(start 3.35 3.35)
+		(end -3.35 3.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ffef7629-b4f3-432e-9e38-3ecf7413bcfe")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "5b543381-e6a0-4a49-9dc2-9e7849af7eac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.25 0 180)
+		(size 1.7 5.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dc3dbf59-3180-4ee4-9e40-2e23ae94674d")
+	)
+	(pad "2" smd rect
+		(at 2.25 0 180)
+		(size 1.7 5.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "16c54028-d40b-4d7c-b15b-fc7df6c15267")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/proje.3dshapes/IND-SMD_L6.0-W6.0-H4.5.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 270)
+		)
+	)
+)

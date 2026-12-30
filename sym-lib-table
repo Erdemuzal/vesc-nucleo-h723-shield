@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "proje")(type "KiCad")(uri "${KIPRJMOD}/lib/proje.kicad_sym")(options "")(descr "Projeye özel semboller (easyeda2kicad / LCSC)"))
+)
